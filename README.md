@@ -1,4 +1,4 @@
-![Screenshot_20250814-232004_maharajasfeast](https://github.com/user-attachments/assets/011e12a8-c347-4229-b288-b0bcf78e67d4)# Maharaja's Feast – Food Delivery App
+# Maharaja's Feast – Food Delivery App
 
 A **Food Delivery Android App** built using **Java** and **XML** in **Android Studio**.  
 This app allows users to browse restaurants, view menus, add items to their cart, and place orders.  
@@ -56,12 +56,7 @@ FoodDeliveryApp/
 ---
 
 ## Screenshots
-
-| Login Screen | Home Screen | Cart Screen |
-|--------------|-------------|-------------|
-| ![Login](screenshots/login.png) | ![Home](https://github.com/user-attachments/assets/403bae7e-124e-4e7f-8a65-994c85fc9ad7)| ![Cart](screenshots/cart.png) |
-
----
+<img src="https://github.com/user-attachments/assets/337af600-aeef-44c9-9f6d-1fed8883bd9c" width="250"/>
 
 ## Future Enhancements
 
