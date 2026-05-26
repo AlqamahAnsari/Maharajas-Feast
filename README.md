@@ -1,75 +1,176 @@
 # Maharaja's Feast – Food Delivery App
 
-A **Food Delivery Android App** built using **Java** and **XML** in **Android Studio**.  
-This app allows users to browse restaurants, view menus, add items to their cart, and place orders.  
-It is designed with clean UI components and scalable architecture, making it a strong foundation for real-world food delivery systems.
+Maharaja's Feast is an Android food delivery application built using Java and XML in Android Studio.
 
+The application enables users to browse restaurants, explore menus, manage carts, and place food orders through a structured and scalable Android application architecture inspired by modern food delivery platforms.
+
+
+## Project Overview
+
+The project focuses on building a feature-rich food delivery system with clean UI design, modular architecture, and scalable Android application workflows.
+
+The application includes:
+
+- User authentication
+- Restaurant browsing
+- Menu exploration
+- Cart management
+- Order placement workflows
+- Notification support
+- User profile management
+  
 
 ## Features
 
-- **User Authentication** – Sign up & login functionality  
-- **Restaurant Listing** – Browse available restaurants & cuisines  
-- **Menu Display** – View menu items with prices & images  
-- **Cart Management** – Add/remove items, view cart total  
-- **Order Placement** – Place and confirm food orders  
-- **Notifications** – Get order updates (Firebase or local)  
-- **User Profile** – Manage account & view past orders  
+### User Authentication
+- User registration and login workflows
+- Account management functionality
+
+### Restaurant Listing
+- Browse restaurants and cuisines
+- Explore available food categories
+
+### Menu Display
+- View menu items with prices and images
+- Restaurant-specific food listings
+
+### Cart Management
+- Add and remove items
+- View cart totals
+- Manage order items
+
+### Order Placement
+- Place and confirm food orders
+- Simulated order workflow
+
+### Notifications
+- Local or Firebase notification support
+- Order update workflows
+
+### User Profile
+- Account management
+- View previous order details
 
 
 ## Tech Stack
 
-- **Frontend (UI):** XML (Layouts, Material Design)  
-- **Backend (Logic):** Java (Activities, Fragments, Adapters, Models)  
-- **Database:**  
-  - Local: SQLite / Room  
-  - Remote (optional): Firebase Firestore / Realtime Database  
-- **Networking:** Retrofit / Volley (if APIs used)  
-- **Image Loading:** Glide / Picasso  
-- **Push Notifications:** Firebase Cloud Messaging  
+### Mobile Development
+- Java
+- XML
+- Android Studio
+- Gradle
+
+### Database
+- SQLite
+- Room Database
+- Firebase Firestore (optional)
+
+### Networking & APIs
+- Retrofit
+- Volley
+
+### Image Loading
+- Glide
+- Picasso
+
+### Notifications
+- Firebase Cloud Messaging
+
+### UI Design
+- Material Design Components
+
+
+## Application Architecture
+
+The project follows a modular Android application structure using Activities, Adapters, Models, utility layers, and database management components to support maintainability and scalability.
 
 
 ## Project Structure
 
-```
-FoodDeliveryApp/
+```text
+Maharajas-Feast/
 │
-├── activities/       # LoginActivity, HomeActivity, CartActivity
-├── adapters/         # RecyclerView Adapters
-├── models/           # User, Restaurant, MenuItem, Order
-├── utils/            # Helpers (validation, constants)
-├── database/         # SQLite/Room Database classes
-└── res/layout/       # XML UI layouts
+├── app/
+│   ├── src/
+│   ├── java/
+│   ├── res/layout/
+│   └── AndroidManifest.xml
+│
+├── gradle/
+├── build.gradle.kts
+├── settings.gradle.kts
+└── README.md
 ```
 
----
 
 ## Installation & Setup
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/AlqamahAnsari/Maharajas-Feast.git
-   ```
-2. Open in **Android Studio**.  
-3. Sync Gradle dependencies.  
-4. Run the app on an **emulator** or a **physical Android device**.  
+### 1. Clone the Repository
 
----
+```bash
+git clone https://github.com/AlqamahAnsari/Maharajas-Feast.git
+```
+
+### 2. Open in Android Studio
+
+Import the project into Android Studio.
+
+### 3. Sync Gradle Dependencies
+
+Allow Android Studio to sync all required dependencies.
+
+### 4. Run the Application
+
+Run the application on:
+
+- Android Emulator
+- Physical Android Device
+
 
 ## Screenshots
+
 <img src="https://github.com/user-attachments/assets/337af600-aeef-44c9-9f6d-1fed8883bd9c" width="250"/>
+
+
+## Learning Outcomes
+
+Through this project, I explored:
+
+- Android application development
+- Java-based mobile architecture
+- XML UI design
+- RecyclerView adapters
+- Local database integration
+- Firebase integration concepts
+- Mobile application workflows
+- UI/UX structuring for Android
+
 
 ## Future Enhancements
 
-- Google Maps integration for delivery tracking  
-- Payment Gateway (Stripe / Razorpay)  
-- Ratings & Reviews for restaurants  
-- AI-based food recommendations  
+- Google Maps integration for delivery tracking
+- Payment gateway integration (Stripe / Razorpay)
+- Ratings and reviews system
+- AI-based food recommendations
+- Cloud backend integration
+- Push notification improvements
+- Admin dashboard support
+
+
+## Contributing
+
+Pull requests, suggestions, and improvements are welcome.
+
+For major changes, please open an issue first to discuss proposed updates.
+
+
+## Author
+
+**Mohammad Alquamah Ansari**   
+GitHub: https://github.com/alqamahansari  
+Portfolio: https://alqamahansari.github.io/
 
 
 ## License
 
-This project is licensed under the **MIT License** – feel free to use and modify it.
-
-## Contributing
-
-Pull requests are welcome! For major changes, please open an issue first to discuss your ideas.  
+This project is licensed under the MIT License.
